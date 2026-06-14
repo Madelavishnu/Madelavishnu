@@ -1,152 +1,78 @@
-I want you to create a world-class GitHub Profile README for an aspiring AI Engineer and Generative AI Developer.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=AI+Engineer;Generative+AI+Developer;Building+RAG+Systems;Building+AI+Agents;TensorFlow+Developer)](https://git.io/typing-svg)
 
-Use the following information:
+<div align="center">
 
-NAME:
-Madela Vishnu Sai Teja
+# 👋 Hi, I'm Madela Vishnu Sai Teja
 
-TITLE:
-AI Engineer | Generative AI Developer | TensorFlow Enthusiast
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=AI+Engineer;Generative+AI+Developer;Building+AI+Agents;Building+Production+RAG+Systems;TensorFlow+Developer;Transformers+%26+LLM+Enthusiast)](https://git.io/typing-svg)
 
-ABOUT ME:
-- Passionate about Artificial Intelligence and Machine Learning.
-- Building projects in Generative AI, LLMs, RAG Systems, AI Agents, NLP, and Deep Learning.
-- Strong in Python, TensorFlow, Machine Learning, and Data Science.
-- Currently learning advanced Generative AI, Transformers, AI Agents, and Production AI Systems.
-- Goal: Become a Master AI Engineer and build impactful AI products.
+</div>
 
-TECH STACK:
 
-Programming:
-Python
 
-AI/ML:
-TensorFlow
-Keras
-Scikit-Learn
-NumPy
-Pandas
-Matplotlib
+## 🧠 About Me
 
-Generative AI:
-Transformers
-Hugging Face
-LangChain
-RAG
-Vector Databases
-AI Agents
+- 🤖 AI Engineer passionate about building intelligent systems
+- 📚 Currently mastering Generative AI, LLMs, RAG, and AI Agents
+- 🐍 Strong in Python, TensorFlow, Keras, and Machine Learning
+- 🚀 Building production-ready AI applications
+- 🎯 Goal: Become a world-class AI Engineer
 
-Backend:
-Flask
-FastAPI
 
-Databases:
-SQLite
-ChromaDB
 
-Tools:
-Git
-GitHub
-VS Code
-Google Colab
+## ⚙️ Tech Stack
 
-FEATURED PROJECTS:
+### Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-1. AI Writer
-   - Generates article summaries using NLP and Transformers.
+### AI / ML
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-2. AI Mental Health Chatbot
-   - Conversational AI chatbot using Hugging Face Transformers.
+### Generative AI
+![Transformers](https://img.shields.io/badge/Transformers-yellow?style=for-the-badge)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-green?style=for-the-badge)
 
-3. Human Emotion Detection from Voice
-   - Detects emotions from speech using audio processing.
+### Backend
+![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
 
-4. Movie Recommendation System
-   - Personalized movie recommendations using ML.
 
-5. Production RAG System
-   - PDF-based intelligent question answering system.
+## 🚀 Featured Projects
 
-6. AI Agent with ReAct and Memory
-   - Agentic AI system using reasoning and memory.
+| Project | Description |
+|----------|-------------|
+| 🤖 AI Portfolio | Productive - System | |
+| 🎙️ Emotion Detection | Detect emotions from human speech |
+| 📚 Production RAG System | PDF Question Answering with Vector DB |
+| ⚡ AI Agent | ReAct Agent with Memory |
 
-README REQUIREMENTS:
 
-SECTION 1:
-Create a modern animated header with waving hand GIF and typing animation.
+## 📊 GitHub Stats
 
-SECTION 2:
-Professional introduction emphasizing AI Engineering and Generative AI.
+![](https://github-readme-stats.vercel.app/api?username=Madelavishnu&show_icons=true&theme=tokyonight)
 
-SECTION 3:
-Add "Current Focus" section including:
-- Generative AI
-- LLMs
-- AI Agents
-- RAG Systems
-- Production AI
+![](https://github-readme-streak-stats.herokuapp.com/?user=Madelavishnu&theme=tokyonight)
 
-SECTION 4:
-Add attractive AI-themed badges for all technologies.
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Madelavishnu&layout=compact&theme=tokyonight)
 
-SECTION 5:
-Create a roadmap section:
 
-Machine Learning → Deep Learning → Transformers → LLMs → RAG → AI Agents → Production AI
+## 🏆 GitHub Trophies
 
-SECTION 6:
-Featured Projects section with icons and descriptions.
+![](https://github-profile-trophy.vercel.app/?username=Madelavishnu&theme=tokyonight)
 
-SECTION 7:
-GitHub Statistics:
-- GitHub Stats Card
-- Streak Stats
-- Top Languages
 
-SECTION 8:
-GitHub Trophies
+## 👀 Profile Views
 
-SECTION 9:
-Learning Journey Timeline:
-- Python
-- Machine Learning
-- Deep Learning
-- NLP
-- Transformers
-- Generative AI
-- AI Agents
+![](https://komarev.com/ghpvc/?username=Madelavishnu&color=blue)
 
-SECTION 10:
-Connect With Me section:
-- GitHub
-- LinkedIn
-- Portfolio
 
-SECTION 11:
-Professional footer with AI-themed quote.
+## 🌐 Connect With Me
 
-DESIGN RULES:
-- Modern dark theme
-- Professional AI Engineer branding
-- Use emojis intelligently
-- Use markdown tables where useful
-- Mobile-friendly layout
-- Clean and professional appearance
-- Focus on AI, GenAI, LLMs, RAG, and AI Agents
-- Generate complete README.md code ready to paste into GitHub
+- Gmail: vishnumadela45@gmail.com
+- GitHub: https://github.com/Madelavishnu
+- LinkedIn: https://www.linkedin.com/in/vishnu-sai-teja-madela-1a2b3c4d/?skipRedirect=true
+- Portfolio: Progess
 
-Return ONLY the final README.md code.
-<!--
-**Madelavishnu/Madelavishnu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
